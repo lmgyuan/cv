@@ -20,5 +20,5 @@ In **Settings → Pages**, the source is **GitHub Actions**. The publishing work
 
 ## General and 3D/personalization CVs
 
-- [General research CV](https://lmgyuan.github.io/cv/CV-general/): Multi-Agent Inference, Real2Sim Bench, and PersonaMem-v2 in Selected Research.
+- [General research CV](https://lmgyuan.github.io/cv/CV-general/): Rethink Agent Swarm, Real2Sim Bench, and PersonaMem-v2 in Selected Research.
 - [3D and personalization CV](https://lmgyuan.github.io/cv/3d-p13n/): PersonaMem-v2, Know Me, Respond to Me, and Real2Sim Bench in Selected Research. PDF: `Yuan_Yuan_CV_3d_P13n.pdf`.
