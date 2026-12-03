@@ -29,11 +29,12 @@ jobs:
           persist-credentials: false
       - name: Package all CV versions
         run: |
-          mkdir -p _site/3d _site/CV-general
-          cp index.html cv.pdf cv-3d.pdf CV-general.pdf _site/
+          mkdir -p _site/3d _site/CV-general _site/3d-p13n
+          cp index.html cv.pdf cv-3d.pdf CV-general.pdf Yuan_Yuan_CV_3d_P13n.pdf _site/
           cp cv.pdf _site/Yuan_Yuan_CV.pdf
           cp 3d/index.html _site/3d/
           cp CV-general/index.html _site/CV-general/
+          cp 3d-p13n/index.html _site/3d-p13n/
       - name: Upload website
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
